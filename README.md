@@ -1,2 +1,10 @@
-# Chamberlin_Collection
-Chamberlin, Thomas C.（Thomas Chrowder），1843-1928；Schur, Ryan M.（转录者）
+创建者	钱伯林，罗林·T.（罗林·托马斯），1881-1948
+主题	中国
+贡献者	Chamberlin, Thomas C.（Thomas Chrowder），1843-1928；Schur, Ryan M.（转录者）
+
+原文地址（贝洛伊特学院馆藏）
+https://dcms.beloit.edu/digital/collection/chamber/
+
+TC Chamberlin 收藏集包含 726 张精美的黑白照片，均来自学院档案馆的 Chamberlin 收藏。这些照片由 Rollin Chamberlin 于 1909 年至 1910 年期间在中国进行考察旅行时拍摄，当时他隶属于东方教育考察委员会。TC Chamberlin 毕业于贝洛伊特学院（1866 届），曾任威斯康星大学教授兼校长、芝加哥大学教授，并担任美国地质学家。他与儿子 Rollin T. Chamberlin 一同前往中国，后者是芝加哥大学教授，也是一位杰出的地质学家。该收藏集中有许多引人入胜、令人叹为观止的照片。
+
+该系列还包含罗林·张伯伦撰写的六本日记，详细记录了他们的旅程以及他们对沿途风景和所见所闻的感想。每本日记均可全文检索。浏览日记时，可通过下拉菜单选择“页面描述”或“页面及文本”查看每页内容。此外，您还可以在“页面描述”页面找到指向该系列其他相关照片的链接。
